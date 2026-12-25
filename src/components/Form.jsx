@@ -16,6 +16,7 @@ function Form() {
     "Biology",
     "Computer Science",
     "Computer Science (Practical)",
+    "Artificial Intelligence",
   ];
 
   const getCurrentAcademicYear = () => {

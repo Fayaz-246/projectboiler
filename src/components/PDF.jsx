@@ -253,7 +253,7 @@ const ProjectPDF = ({
         {/* <Text style={styles.largeBold}>GREENWOODS PUBLIC SCHOOL</Text>
         <Text style={styles.largeBoldSpaced}>BEKAL</Text> */}
         <Text style={styles.largeBoldSpaced}>
-          SECONDARY LEVEL DEARTMENT
+          SECONDARY LEVEL DEPARTMENT
         </Text>
       </View>
       <View style={styles.logo}>

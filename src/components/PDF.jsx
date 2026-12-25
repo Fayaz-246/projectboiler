@@ -188,7 +188,7 @@ const ProjectPDF = ({
       </View>
       <View style={styles.section}>
         <Text style={styles.largeBoldSpaced}>
-          Department of Secondary Level
+          SECONDARY LEVEL DEPARTMENT  
         </Text>
         <Text style={styles.large}>Greenwoods Public School</Text>
         <Text style={styles.large}>Bekal</Text>

@@ -134,7 +134,7 @@ function Form() {
             </option>
             {teachers.map((teacherInfo) => (
               <option
-                value={teacherInfo.name}
+                value={`${teacherInfo.name} - ${teacherInfo.subject}`}
                 key={`${teacherInfo.name}-${teacherInfo.subject}`}
               >
                 {teacherInfo.name} — {teacherInfo.subject}
@@ -166,7 +166,7 @@ function Form() {
               grade,
               subject,
               teacher,
-              teacherSubject: teachers.find((t) => t.name === teacher)?.subject,
+              teacherSubject: teachers.find((t) => `${t.name} - ${t.subject}` === teacher)?.subject,
               year,
             }}
           />

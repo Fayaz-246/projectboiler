@@ -154,7 +154,9 @@ const ProjectPDF = ({
   year,
 }) => {
   const teacherLabel = teacherSubject
-    ? `${teacher}, ${teacherSubject} Faculty`
+    ? teacher.includes(" - ")
+      ? `${teacherSubject} Faculty`
+      : `${teacher}, ${teacherSubject} Faculty`
     : teacher;
 
   return (

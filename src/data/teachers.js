@@ -4,6 +4,7 @@ export const teachers = [
   { name: "Mrs. Rajani K V", subject: "Mathematics" },
   { name: "Mrs. Harsha K P", subject: "Biology" },
   { name: "Mr. Mohammed Naheemuddin M A", subject: "Computer Science" },
+  { name: "Mr. Mohammed Naheemuddin M A", subject: "Artificial Intelligence" },
   { name: "Mrs. Vidya P", subject: "English" },
   { name: "Mrs. Sreeja V", subject: "English" },
 ];
